@@ -3,6 +3,15 @@
     <channel>
         <title>Embezel</title>
         <item>
+            <title>2.2.1</title>
+            <pubDate>Sat, 12 Dec 2026 23:21:01 +0100</pubDate>
+            <sparkle:version>2.2.1</sparkle:version>
+            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/apparata/Embezel/releases/download/2.2.1/Embezel-2.2.1.dmg" length="35994613" type="application/octet-stream" sparkle:edSignature="gf3ZT2sw3lZEP0A03tFvC/W7G6K8NehQRS+bjX22DIuWgUf52RC3n7ZsTxdTJTIMlhmwvdLZeh1fuSQkhdYSAQ=="/>
+        </item>
+        <item>
             <title>2.2.0</title>
             <pubDate>Sat, 24 Oct 2026 00:35:47 +0200</pubDate>
             <sparkle:version>2.2.0</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/apparata/Embezel/releases/download/2.1.0/Embezel-2.1.0.dmg" length="35845627" type="application/octet-stream" sparkle:edSignature="lWKmnkVoRQ3uf51rvWrsnQJfHiHorCGyT1/yKsWowmHPG4QAAxwIG3XOSBF2KFQAp1RSJwDN0u7rMjthB3JtDg=="/>
-        </item>
-        <item>
-            <title>2.0.0</title>
-            <pubDate>Sat, 03 Oct 2026 10:39:05 +0200</pubDate>
-            <sparkle:version>2.0.0</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/apparata/Embezel/releases/download/2.0.0/Embezel-2.0.0.dmg" length="35742463" type="application/octet-stream" sparkle:edSignature="yTuN/CPv1MGOKXvd2xVomwXHbL5HZluD25RVCwO+s8ZWSAl/rmul6bAkKSkmQiQ/ip73szuauqheUu/rn9HoCQ=="/>
         </item>
     </channel>
 </rss>
