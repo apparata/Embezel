@@ -439,7 +439,7 @@
 			repositoryURL = "https://github.com/sparkle-project/Sparkle";
 			requirement = {
 				kind = exactVersion;
-				version = 2.9.1;
+				version = 2.10.1;
 			};
 		};
 		8C9D2E68E397659403E722E4 /* XCRemoteSwiftPackageReference "AttributionsUI" */ = {

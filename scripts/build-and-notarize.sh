@@ -19,7 +19,7 @@ APP_NAME="Embezel"
 BUNDLE_ID="se.apparata.AppSnap"
 TEAM_ID="DR5YAK7GKS"
 KEYCHAIN_PROFILE="notary"
-SPARKLE_VERSION="2.9.0"
+SPARKLE_VERSION="2.10.1"
 GH_OWNER="apparata"
 GH_REPO="Embezel"
 
